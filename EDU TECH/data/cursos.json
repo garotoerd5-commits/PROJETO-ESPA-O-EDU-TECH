@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Técnico em Desenvolvimento de Sistemas",
+    "nivel": "Técnico",
+    "cargaHoraria": 1200,
+    "descricao": "Aprenda web, banco de dados e projetos."
+  },
+  {
+    "id": 2,
+    "titulo": "Programador de Internet",
+    "nivel": "Qualificação",
+    "cargaHoraria": 200,
+    "descricao": "HTML, CSS e JavaScript na prática."
+  }
+] 

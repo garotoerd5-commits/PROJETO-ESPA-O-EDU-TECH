@@ -129,7 +129,7 @@ nav a:hover {
   padding: 30px 20px;
 }
 
-.card {
+.card-curso {
   background-color: white;
   margin: 12px 0;
   border: 1px solid #dddddd;
@@ -148,7 +148,10 @@ nav a:hover {
 
 .curso img{
   max-width: 100%;
-  height: auto;
+  height: 140px;
+  margin-top: 10px;
+  object-fit: contain;
+  background-color: #ffffff;
 }
 
 /* PAGINAS CONTATO */
@@ -176,4 +179,28 @@ input:focus,textarea:focus{
 
 #conteinerfoourContato{
   text-align: center;
+}
+
+.contatoForm{
+max-width: 500px;
+margin:0 auto; 
+display:flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.cadastro, .Login{
+  padding: 40px 20px;
+}
+
+.loginForm, .cadastroForm{
+  max-width: 500px;
+  margin:0 auto; 
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.234);
+  gap: 10px;
 }

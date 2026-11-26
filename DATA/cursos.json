@@ -1,0 +1,23 @@
+[
+     {
+        "id": 1,
+        "titulo": "Desenvolvimento Web",
+        "descrição": "Aprenda Html, CSS,JS e práticas modernas",
+        "cargaHoraria": 40,
+        "img":"../IMAGES/CURSO DE JOGOS.png/"
+    },
+    {
+        "id": 2,
+        "titulo": "Jogos Digitais",
+        "descrição": " Aprenda a desenvolver jogo digitais, desde o design a programação",
+        "cargaHoraria": 60,
+        "img":"../IMAGES/CURSO DE JOGOS.png/"
+    },
+    {
+        "id": 3,
+        "titulo": "Informática básica",
+        "descrição": "Domine o uso de computador e aplicativos essenciais",
+        "cargaHoraria": 30,
+        "img":"../IMAGES/INFORMATICABASICA.jpg"
+    }
+]

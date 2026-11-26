@@ -33,37 +33,14 @@
     <!-- Conteúdo da página -->
     <main>
       <!-- Sessão dos cursos-->
-      <section>
-        <h2>Nossos cursos</h2>
-        <!-- Cards dos cursos -->
-        <article>
-          <img src="../IMAGES/CURSO DE JOGOS.png" alt="Jogos digitais" />
-          <h3>Desenvolvimento Web</h3>
-          <p>Aprenda HTML, css e práticas modernas de Desenvolvimento.</p>
-          <strong>Carga horária:</strong> 40H
-        </article>
-        <article>
-          <img src="../IMAGES/INFORMATICABASICA.jpg" alt="Informática básica" />
-          <h3>Informática básica</h3>
-          <p>Domine o uso de computador e aplicativos essenciais</p>
-          <strong>Carga horária:</strong> 30H
-        </article>
-        <article>
-          <img src="../IMAGES/CURSO DE JOGOS.png" alt="Jogos digitais" />
-          <h3>Jogos Digitais</h3>
-          <p>
-            Aprenda a desenvolver jogo digitais, desde o design a programação
-          </p>
-          <strong>Carga horária:</strong> 60H
-        </article>
-      </section>
-    </main>
-    <!-- ------------------ -->
-    <footer>
-      <!-- Rodapé da página -->
-      <p>©2026 EduTech. Todos os direitos reservados</p>
-      <p><a href="contato.html">Entre em contato conosco</a></p>
-    </footer>
-  </body>
-</html>
+    <h2>Nossos cursos</h2>
+    <label for="buscaCursos">Buscar curso</label>
+    <input id="buscaCursos" type="search" placeholder="Buscar curso..." disabled>
+    <p id="statusCursos" role="status">Carregando cursos…</p>
+    <div id="listaCursos"></div>
+    <script src="../JS/catalogo.js" defer></script> 
 
+    <script src="../js/cursos.js"></script>
+</body>
+
+</html>
